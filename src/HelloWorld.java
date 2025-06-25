@@ -1,3 +1,3 @@
-public class hello {
-  nonsense
+public class HelloWorld {
+  // nonsense
 }
